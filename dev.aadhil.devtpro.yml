@@ -1,6 +1,9 @@
 app-id: dev.aadhil.devtpro
 runtime: org.freedesktop.Platform
-runtime-version: '26.08'
+# Temporarily on 25.08: since freedesktop-sdk 26.08.5 (2026-11-30, Mesa
+# 26.2.8) GTK cannot create an OpenGL context on Wayland, so Flutter apps
+# never draw a frame (no window). Move back to 26.08 once that is fixed.
+runtime-version: '25.08'
 sdk: org.freedesktop.Sdk
 command: devtpro
 separate-locales: false
