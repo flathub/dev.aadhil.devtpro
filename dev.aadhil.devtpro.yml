@@ -32,8 +32,8 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://aadhil.dev/media/releases/devtpro/devtpro-linux-x86_64-9.0.4.tar.xz
-        sha256: 'ba083b1230b79a523f9d97e74e99d3b24a7d6b3a42b3c1b16896c8fbf2df7ab2'
+        url: https://aadhil.dev/media/releases/devtpro/devtpro-linux-x86_64-9.0.5.tar.xz
+        sha256: 'c3d54f26e5cc316c66905faeed969e1c45b8d8131481da6daa4eb4e43543bce9'
       # `flatpak run dev.aadhil.devtpro` opens the app, also for devtpro://
       # links (the desktop file passes %U). With a command line tool command
       # it runs the bundled CLI instead, e.g.
